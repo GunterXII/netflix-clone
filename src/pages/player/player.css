@@ -1,0 +1,75 @@
+.player {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #000; /* lo sfondo nero rende il player più immersivo */
+    color: #fff;
+    position: relative;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.player img {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    cursor: pointer;
+    width: 46px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.player img:hover {
+    transform: scale(1.1);
+    opacity: 0.85;
+}
+
+.player iframe {
+    width: 90%;
+    max-width: 900px;
+    height: 60vh;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+    border: none;
+}
+
+.player-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 900px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #b3b3b3;
+}
+
+.player-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.player-info span {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.player-info span:hover {
+    color: #e50914; /* highlight Netflix */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .player iframe {
+        width: 100%;
+        height: 50vh;
+    }
+
+    .player-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,142 @@
+.navbar {
+    width: 100%;
+    padding: 16px 6%; /* leggermente meno padding per un look più compatto */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    color: #e5e5e5;
+    background: linear-gradient(180deg, rgba(0,0,0,0.85) 0%, transparent 100%);
+    z-index: 10;
+     transition: background-color 0.4s ease, box-shadow 0.4s ease; /* 👈 transizione smooth */
+}
+
+/* Nav left */
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 40px; /* più compatto */
+}
+
+.navbar-left img {
+    width: 95px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.navbar-left img:hover {
+    transform: scale(1.05); /* piccolo effetto per dare vita al logo */
+}
+
+.navbar-left ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.navbar-left ul li {
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.navbar-left ul li:hover {
+    color: #ffffff;
+}
+
+/* Nav right */
+.navbar-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.navbar-right .icons {
+    width: 22px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.navbar-right .icons:hover {
+    opacity: 0.7;
+}
+
+.profile {
+    border-radius: 4px;
+    width: 36px;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease;
+}
+
+.profile:hover {
+    box-shadow: 0 0 0 2px rgba(229, 229, 229, 0.4);
+}
+
+.navbar-profile {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/* Dropdown */
+.dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: max-content;
+    background-color: #191919;
+    padding: 14px 18px;
+    border-radius: 4px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.5);
+    display: none;
+    animation: fadeIn 0.2s ease forwards;
+}
+
+.dropdown p {
+    font-size: 13px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    text-decoration: underline;
+}
+
+.dropdown p:hover {
+    color: #ffffff;
+}
+
+.navbar-profile:hover .dropdown {
+    display: block;
+}
+
+/* Animazione dropdown */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1;  }
+}
+.nav-dark {
+  background-color: rgba(0, 0, 0, 0.9); /* scuro semi-trasparente */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); /* ombra elegante */
+}
+@media (max-width:800px){
+    .navbar{
+        padding:20px 4%;
+    }
+    .navbar-left ul{
+        display:none
+    }
+    .navbar img{
+        height:25px;
+    }
+}
+@media (max-width:500px){
+    .navbar img{
+        height:20px
+    }
+    .navbar-right{
+        gap:10px
+    }
+}
