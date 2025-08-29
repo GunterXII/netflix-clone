@@ -30,7 +30,7 @@ Ispirato al tutorial di **GreatStack**, ma il progetto è stato personalizzato e
 🚀 **Come avviare il progetto localmente:**  
 1. Clona il repository:  
 ```bash
-git clone https://github.com/TUO_USERNAME/netflix-clone.git
+git clone https://github.com/GunterXII/netflix-clone.git
 cd netflix-clone
 npm install
 Crea un file .env nella root con le tue API key:VITE_FIREBASE_API_KEY=...
